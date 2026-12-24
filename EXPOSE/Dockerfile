@@ -1,2 +1,2 @@
-FROM cmd:V1
-EXPOSE 80/TCP
+FROM cmd:v1
+EXPOSE 80/tcp
