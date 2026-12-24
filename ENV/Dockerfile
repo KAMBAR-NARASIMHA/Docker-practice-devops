@@ -2,4 +2,4 @@ FROM almalinux:9
 ENV COURSE="DOCKER" \
     TRAINER="K NARASIMHA" \
     DURATION="120MIN"
-CMD ["sleep", "15"]
+CMD ["sleep", "50"]
