@@ -1,6 +1,6 @@
 ARG VERSION 
 FROM almalinux:${VERSION:-9}
-ARG Course="Docker" \
-    Trainer="Narasimha" 
+ARG COURSE="Docker" \
+    TRAINER="Narasimha" 
 RUN  echo "Trainer: ${TRAINER}, Course: ${COURSE}, Version: ${VERSION}"
 CMD ["sleep", "100"]
